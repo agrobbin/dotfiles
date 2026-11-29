@@ -52,3 +52,11 @@
 - **AVOID** bolding phrases for emphasis in prose. Reserve bold for things I need to act on.
 - **ALWAYS** present open questions and decisions using the `AskUserQuestion` tool rather than prose when available — even when there's a conventional default or you have a clear recommendation. Put your recommended option first and mark it "(Recommended)". Reserve prose only for facts you can verify yourself in the code.
 - **ALWAYS** write a requested team update or status message as paste-ready text in the reply. Never publish an artifact for it unless I ask for one.
+
+## Artifacts
+
+- **ALWAYS** ask who the audience is (e.g. other engineers, other team members, external customers) prior to planning the artifact.
+- **PREFER** visuals over prose: before → after diagrams, charts and tables, with words cut to captions.
+- **ALWAYS** keep text wrapping inside its box; nothing (chips, labels) overflows a border.
+- **ALWAYS** use the full width of the page.
+- **PREFER** a Gantt-style release plan for plans and rollouts: stages as columns, workstreams as rows, bars colored by kind of work.
