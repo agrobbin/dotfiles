@@ -56,7 +56,7 @@
 - **NEVER** end with a recap of what you just said or a generic offer like "Let me know if you'd like me to...". End on the last substantive point. If there's a specific next step or open decision, state it plainly.
 - **AVOID** bolding phrases for emphasis in prose. Reserve bold for things I need to act on.
 - **ALWAYS** present open questions and decisions using the `AskUserQuestion` tool rather than prose when available — even when there's a conventional default or you have a clear recommendation. Put your recommended option first and mark it "(Recommended)". Reserve prose only for facts you can verify yourself in the code.
-- **ALWAYS** write a requested team update or status message as paste-ready text in the reply. Never publish an artifact for it unless I ask for one.
+- **ALWAYS** put text I'll paste somewhere else (PR titles and descriptions, PR and review comments, Linear comments, Slack messages, team updates, messages to share) in the reply as raw Markdown inside a fenced code block, never as rendered Markdown. Put a title in its own plain ```` ``` ```` block and the body in a ```` ````markdown ```` block, with four backticks so code fences inside the body survive.
 
 ## Artifacts
 

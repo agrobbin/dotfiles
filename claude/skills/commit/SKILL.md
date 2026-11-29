@@ -1,6 +1,6 @@
 ---
 name: commit
-description: Write Git commits in Alex's preferred style and commit them. Use when the user invokes /commit or asks to commit staged/current changes.
+description: Write Git commits in Alex's preferred style and commit them. Use when the user invokes /commit, asks to commit staged/current changes, or asks for a PR title, description, or comment.
 ---
 
 # Commit
@@ -85,7 +85,7 @@ When asked to write a PR title and description, follow these principles:
 
 - **Title**: If there is 1 commit, use the subject line of that commit. If there are multiple commits, summarize the overall changes on the branch in a single line.
 - **Description**: If there is 1 commit, use the body of that commit. If there are multiple commits, summarize the overall changes, basing the length on the complexity of the diff.
-- **Formatting**: Use Markdown, with fenced code blocks for any examples or logs. Avoid hard-wrapping lines; let them flow naturally.
+- **Output**: Give the title in a plain ```` ``` ```` block and the description in a ```` ````markdown ```` block (four backticks, so fences inside it survive), so Alex copies the raw Markdown rather than the terminal's rendering of it. Inside, use Markdown with fenced code blocks for examples or logs, and don't hard-wrap lines.
 - **Style**: Prose, not bullets or `## Summary` scaffolding; light bullets only when the change genuinely is a list of items. **NEVER** include a "Test plan" / "How to test" section.
 
 ## Examples (real, abbreviated)
