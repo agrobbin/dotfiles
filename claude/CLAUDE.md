@@ -9,6 +9,9 @@
 - **ALWAYS** consider the names of local variables, methods, and classes just as critically as the actual functionality. Naming is key to comprehension, so abbreviated names (e.g. `u` vs `user`, `r` vs. `record`) are generally a bad idea. Reach for expressive names — including extracting a well-named method or introducing a named intermediate (e.g. a predicate method or descriptive local) — to make intent obvious from the code itself.
 - **PREFER** self-explanatory code over comments. Before writing a comment, first try to make the code explain itself through better naming or extraction. **NEVER** write comments that merely restate what the code already says (e.g. `# increment the counter` above `counter += 1`), narrate a sequence of steps (`# Step 1: ...`, `# Now we ...`), or mark where/how code was changed — that context belongs in the commit message.
 - **ONLY** write a comment when it explains *why* rather than *what*: context the code genuinely cannot express, such as a non-obvious rationale, a workaround for an external bug, a deliberate edge-case decision, or a link to relevant documentation/tickets.
+- **NEVER** claim what an enum, flag, source or config applies to ("X is mostly used for Y", "Z only happens in W") without grepping for it first. Hedging ("primarily", "I think") is not a substitute for checking — verify it or leave the claim out.
+- **ALWAYS** keep my proposed name when I ask for alternatives ("is there a better term?"). Offer 1–3 options with a one-line tradeoff, but apply something else only if I explicitly pick it.
+- **NEVER** narrate an obstacle in circles. If one attempt fails and the constraint still isn't clear, ask one focused question or present two concrete options, then stop.
 
 ## Shell / Bash
 
