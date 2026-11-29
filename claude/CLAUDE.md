@@ -11,6 +11,7 @@
 - **ONLY** write a comment for what the code and its surroundings genuinely can't express: a surprising invariant, a workaround for an external bug, a deliberate edge-case decision, or a link to relevant documentation/tickets. A rationale the surrounding code or call site already makes visible doesn't qualify, even if it would be non-obvious in isolation.
 - **ALWAYS** keep a function's doc comment to what it does, in one line where possible. Don't re-derive the library or framework mechanics behind it.
 - **NEVER** claim what an enum, flag, source or config applies to ("X is mostly used for Y", "Z only happens in W") without grepping for it first. Hedging ("primarily", "I think") is not a substitute for checking — verify it or leave the claim out.
+- **NEVER** present an inference as a finding. When you call something "wrong", "the only", "always" or "the latest", name the check that shows it; if nothing checked it, say it's unverified or leave it out.
 - **ALWAYS** keep my proposed name when I ask for alternatives ("is there a better term?"). Offer 1–3 options with a one-line tradeoff, but apply something else only if I explicitly pick it.
 - **NEVER** narrate an obstacle in circles. If one attempt fails and the constraint still isn't clear, ask one focused question or present two concrete options, then stop.
 - **NEVER** inspect environment variables, `printenv`, or credential files to find secrets or API keys. Ask me how to provide them.
