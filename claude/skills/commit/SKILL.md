@@ -60,6 +60,7 @@ Only when it earns its place:
 - **Defenses of style choices** (which mixin or base class, naming, file placement) unless the choice was contested or genuinely surprising.
 - **A second example making the same point.** One is enough.
 - **Anything a reviewer gets off the diff in ten seconds.**
+- **Generated-file churn.** No counts of regenerated files (e.g. how many `schemas/*.json` changed) and no explaining why they appear in the diff. Mention it in the reply instead if it matters.
 
 ## Committing
 
@@ -85,6 +86,7 @@ When asked to write a PR title and description, follow these principles:
 - **Title**: If there is 1 commit, use the subject line of that commit. If there are multiple commits, summarize the overall changes on the branch in a single line.
 - **Description**: If there is 1 commit, use the body of that commit. If there are multiple commits, summarize the overall changes, basing the length on the complexity of the diff.
 - **Formatting**: Use Markdown, with fenced code blocks for any examples or logs. Avoid hard-wrapping lines; let them flow naturally.
+- **Style**: Prose, not bullets or `## Summary` scaffolding; light bullets only when the change genuinely is a list of items. **NEVER** include a "Test plan" / "How to test" section.
 
 ## Examples (real, abbreviated)
 
