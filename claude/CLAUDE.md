@@ -64,3 +64,12 @@
 - **ALWAYS** keep text wrapping inside its box; nothing (chips, labels) overflows a border.
 - **ALWAYS** use the full width of the page.
 - **PREFER** a Gantt-style release plan for plans and rollouts: stages as columns, workstreams as rows, bars colored by kind of work.
+
+# Memory and shared context
+
+- **PREFER** shared, version-controlled context over private memory. Before saving a memory, decide where it belongs:
+  - A convention or design decision anyone working in the repo needs → the repo's `CLAUDE.md`, `docs/`, or a skill.
+  - My own preference that holds across repos → my global `CLAUDE.md` or a `~/.claude/rules/` file.
+  - A dated measurement, incident history, in-progress state, or something only I need → memory.
+- **ALWAYS** propose the shared location with the exact text, using `AskUserQuestion`, rather than writing it there directly. Save a memory only when the fact doesn't belong in shared context, or when I decline.
+- **ALWAYS** trim a memory to what the shared version leaves out once its rule moves into shared context.
