@@ -19,15 +19,10 @@
 - **AVOID** using `echo "EXIT: $?"`-style pipe command, which forces a command to require its own permission.
 - **ALWAYS** write temporary files (scripts, intermediate output, scratch data) to the session scratchpad directory — **NEVER** `/tmp` or other system temp dirs.
 
-## Ruby / Rails
-
-- **PREFER** isolating presentational logic from domain model logic. Models should provide the core data, while other classes then use that model.
-- **PREFER** approaching problems based on the nouns and verbs that are involved. Nouns are often models / classes, while verbs are the ways those models interact with one another. Predicate methods allow you to ask questions of those nouns.
-- **NEVER** run `db:test:prepare` explicitly. The test database is automatically maintained by Rails as part of test setup.
-
 ## Testing
 
-- **ALWAYS** verify that new assertions are actually present when adding or modifying tests. Every new behavior needs at least 1 test. Do not just add code — confirm the assertions exist.
+- **ALWAYS** verify that new assertions are actually present when adding or modifying tests.
+- **PREFER** writing a test for every behavior change, unless the test is a mock-everything test that doesn't provide material assurance of behavior.
 
 ## Git
 
